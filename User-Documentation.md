@@ -1,6 +1,6 @@
 # End User Documentation
 
-You can configure supported vehicles and some features. See [Mission makers and server settings](MissionMaker.md)
+You can configure supported vehicles and some features. See [Mission makers and server settings](Mission-Makers-Documentation)
 
 Install
 -------
