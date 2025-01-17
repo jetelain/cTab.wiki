@@ -1,4 +1,4 @@
-See also [Install and key bindings](EndUser.md)
+See also [Install and key bindings](User Documentation)
 
 For Mission Makers
 ------------------
