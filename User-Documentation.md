@@ -7,10 +7,10 @@ Install
 
 ### Steam Workshop install (recommanded for end users)
 
-Subscribe to the mod from the [Steam Workshop page](TODO). Then in the Arma3 game launcher, in the "Mods" tab check "CBA_A3" and "cTab - Blue Force Tracking".
+Subscribe to the mod from the [Steam Workshop page](https://steamcommunity.com/workshop/filedetails/?id=2262006564). Then in the Arma3 game launcher, in the "Mods" tab check "CBA_A3" and "cTab - Blue Force Tracking".
 
 ### Full manual install (required for servers)
-Place the `@cTab` and `userconfig` folders in your ArmA 3 folder (*both on the server and the clients*). Then start the game with `@CBA_A3`and `@cTab`. It can be done either by enabling the necessary mods in the game settings (Settings -> Expansions), or by adding the mod names to the game shortcut after the EXE file, i.e. `...\arma3.exe -mod=@CBA_A3;@cTab`.
+Place the `@cTab` folder in your ArmA 3 folder (*both on the server and the clients*). Then start the game with `@CBA_A3`and `@cTab`. It can be done either by enabling the necessary mods in the game settings (Settings -> Expansions), or by adding the mod names to the game shortcut after the EXE file, i.e. `...\arma3.exe -mod=@CBA_A3;@cTab`.
 
 The keys folder is for the server key.
 
