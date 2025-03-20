@@ -47,3 +47,9 @@ Photos are available in "Imagery Intelligence Feed". On the left bottom corner, 
 
 You can use the "Download all" button to get a zip file with all photos from the feed.
 
+
+
+
+
+
+
