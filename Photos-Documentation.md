@@ -1,3 +1,5 @@
+This documentation is about a work in progress feature. It's not yet available.
+
 # Requirements
 
 To be able to take photos, you need cTab IRL / cTab Connect mod.
