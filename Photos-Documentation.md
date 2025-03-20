@@ -45,4 +45,5 @@ Aerial photos that are not too distorted, can be displayed on the map. Click on 
 
 Photos are available in "Imagery Intelligence Feed". On the left bottom corner, click on ![image](https://github.com/user-attachments/assets/a9c035be-3523-4bb3-b776-3f73a9bca00e) feed icon
 
+You can use the "Download all" button to get a zip file with all photos from the feed.
 
