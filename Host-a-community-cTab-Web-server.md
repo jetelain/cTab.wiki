@@ -182,7 +182,7 @@ Server address is configured with CBA Settings, in the cTab section (parameter n
 
 The [photo service](https://github.com/jetelain/cTab/wiki/Photos-Documentation) has specific configuration.
 
-By default, resolution is restricted to 720x1280, and global limit is 15000 photos (can be up to 5 GB).
+By default, resolution is restricted to 720x1280, and global limit is 15000 photos (around 5 GB with default resolution).
 
 You can change this configuration: edit settings with `nano /opt/ctab/appsettings.Production.json` (if scripted install) or `nano /var/www/ctab/appsettings.json` (if full manual install).
 
