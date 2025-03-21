@@ -21,7 +21,17 @@ If you have a large communauty, you can host up to 500 players, but server must 
 
 ## Install .NET 8 SDK
 
+```
+sudo apt-get install -y dotnet-sdk-8.0
+```
+
 ## Launch install script
+
+```
+wget https://raw.githubusercontent.com/jetelain/cTab/refs/heads/master/cTabIRL/setup/setup.sh
+chmod +x setup.sh
+./setup.sh
+```
 
 # 2.B. Install cTabWebApp : Full manual installation
 
@@ -29,13 +39,17 @@ If you have a large communauty, you can host up to 500 players, but server must 
 
 See https://learn.microsoft.com/en-us/dotnet/core/install/linux
 
+```
+sudo apt-get install -y dotnet-8.0
+```
+
 ## Install files
 
 Create a directory for cTabWebApp files with command `sudo mkdir /var/www/ctab`
 
 Ensure that you will be able to upload files with `sudo chown $USER:$USER /var/www/ctab`
 
-Download zip from https://github.com/jetelain/cTab/releases/download/2.7.0.0/cTabIRL_MultiPlayer_Linux_x64.zip
+Download zip from https://github.com/jetelain/cTab/releases/
 
 Upload it to the server with a SFTP client, then extract content to `/var/www/ctab` 
 
@@ -125,7 +139,37 @@ Then enable the web site with `sudo a2ensite 001-ctab`
 
 Restart Apache2 to make configuration effective with `sudo systemctl reload apache2`
 
-# 4. Start and test web site
+
+# 4. Setup Certbot
+
+Web browsers requires web sites to use https. https://certbot.eff.org/ is the easier way to get a working https server.
+
+Install the certbot snap
+```
+sudo snap install --classic certbot
+```
+
+Configure your website
+```
+sudo certbot --apache
+```
+
+Once it's configured, edit the generated file with nano to add a `RequestHeader set` directive.
+```
+sudo nano /etc/apache2/sites-available/001-ctab-le-ssl.conf
+``` 
+
+Add this line below `ProxyTimeout 3600`
+```
+RequestHeader set "X-Forwarded-Proto" expr=%{REQUEST_SCHEME}
+```
+
+Reload Apache2 configuration to make it effective with 
+```
+sudo systemctl reload apache2
+```
+
+# 5. Start and test web site
 
 Start the cTabWebApp with `sudo systemctl start kestrel-ctab.service`
 
@@ -133,7 +177,7 @@ Open a web browser on the address you have configured (http://ctab.yourhostname.
 
 In case of trouble, you can check service status with `sudo systemctl status kestrel-ctab.service`, or see logs with `journalctl -fu kestrel-ctab.service --since today`.
 
-# 5. Configure cTab IRL in-game
+# 6. Configure cTab IRL in-game
 
 You may preconfigure cTab IRL server for all players on your Arma3 server, or let each user opt-in for your server.
 
