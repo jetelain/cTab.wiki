@@ -201,3 +201,5 @@ Add an `"Images"` section with wanted settings values. Default values are :
   }
 }
 ```
+
+Server address needs to be whitelisted in allowedHTMLLoadURIs with the [Description.ext](https://community.bistudio.com/wiki/Description.ext#CfgCommands) of the mission.
