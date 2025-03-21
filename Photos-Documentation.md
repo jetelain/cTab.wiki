@@ -6,7 +6,7 @@ To be able to take photos, you need cTab IRL / cTab Connect mod.
 
 The current version is not compatible with Battleye (stable version might get whitelisted).
 
-If you use a community cTab Web Server, ensure that server is up to date, and that server address is whitelisted in allowedHTMLLoadURIs with the [Description.ext](https://community.bistudio.com/wiki/Description.ext#CfgCommands) of the mission.
+If you use a [community cTab Web Server](https://github.com/jetelain/cTab/wiki/Host-a-community-cTab-Web-server), ensure that server is up to date, and that server address is whitelisted in allowedHTMLLoadURIs with the [Description.ext](https://community.bistudio.com/wiki/Description.ext#CfgCommands) of the mission.
 
 Photo service is only available in multi-player game sessions and on "Cloud" version of cTab Web Server.
 
