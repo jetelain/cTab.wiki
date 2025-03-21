@@ -1,6 +1,6 @@
 # 1. Prepare
 
-In order to install cTabWebApp on your communauty server, you will require :
+In order to install cTabWebApp on your community server, you will require :
 - Linux server with Ubuntu 18+ (can work with other distributions, but commands to install will be different)
   - 2 GHz CPU or more
   - 1 GB RAM or more
@@ -10,7 +10,7 @@ In order to install cTabWebApp on your communauty server, you will require :
 - SFTP client such as FileZilla
 - User account on server with "sudo" rights and SSH access
 
-If you have a large communauty, you can host up to 500 players, but server must have much more higher requirements :
+If you have a large community, you can host up to 500 players, but server must have much more higher requirements :
 - 4 GB or more RAM
 - 8 CPU Cores at 2 Ghz or more (a single player requires at average 0.015 Cores at 2 GHz)
 - 150 MB/s network (a single player requires at average 0.3 MB/s)
