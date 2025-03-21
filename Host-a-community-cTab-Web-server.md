@@ -177,3 +177,27 @@ In case of trouble, you can check service status with `sudo systemctl status kes
 You may preconfigure cTab IRL server for all players on your Arma3 server, or let each user opt-in for your server.
 
 Server address is configured with CBA Settings, in the cTab section (parameter name `ctab_irl_connect_uri`), address must ends with "/hub" (http://ctab.yourhostname.com/hub for the previous example)
+
+# 7. Photo service configuration
+
+The [photo service](https://github.com/jetelain/cTab/wiki/Photos-Documentation) has specific configuration.
+
+By default, resolution is restricted to 720x1280, and global limit is 15000 photos (can be up to 5 GB).
+
+You can change this configuration: edit settings with `nano /opt/ctab/appsettings.Production.json` (if scripted install) or `nano /var/www/ctab/appsettings.json` (if full manual install).
+
+Add an `"Images"` section with wanted settings values. Default values are :
+```json
+{
+  ...
+  "Images": {
+    "MaxTotalImageCount": 15000,
+    "MaxSessionImageCount": 75,
+    "RetentionDuration": "0.12:00:00",
+    "StorageLocation": "/tmp/cTabWebApp/PlayerTakenImages",
+    "MaxWidth": 720,
+    "MaxHeight": 1280,
+    "MaxImageSizeInBytes": 1048576
+  }
+}
+```
