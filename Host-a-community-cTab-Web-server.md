@@ -159,11 +159,6 @@ Once it's configured, edit the generated file with nano to add a `RequestHeader 
 sudo nano /etc/apache2/sites-available/001-ctab-le-ssl.conf
 ``` 
 
-Add this line below `ProxyTimeout 3600`
-```
-RequestHeader set "X-Forwarded-Proto" expr=%{REQUEST_SCHEME}
-```
-
 Reload Apache2 configuration to make it effective with 
 ```
 sudo systemctl reload apache2
