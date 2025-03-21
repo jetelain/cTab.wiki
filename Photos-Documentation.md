@@ -14,14 +14,31 @@ Photo service is only available in multi-player game sessions and on "Cloud" ver
 
 ## Vehicles (terrestrial, or aerial)
 
+Enter a vehicle on Gunner or Commander slot.
+
+Press mouse right button to switch to camera view, then take photo with <kbd>Ctrl</kbd> + <kbd>P</kbd>.
+
+## Drones
+
+Ensure to have drone terminal.
+
+Enter into gunner view of the drone, then take photo with <kbd>Ctrl</kbd> + <kbd>P</kbd>.
 
 ## Binoculars
 
+Ensure to have binoculars in the appropriate slot.
+
+Equip binoculars with key <kbd>B</kbd>, press mouse right button to switch to binoculars view, then take photo with <kbd>Ctrl</kbd> + <kbd>P</kbd>.
 
 ## Cameras
 
-This feature need an additional mod: [Hate's Digital Camera](https://steamcommunity.com/sharedfiles/filedetails/?id=2577441180).
+This feature needs an additional mod: [Hate's Digital Camera](https://steamcommunity.com/sharedfiles/filedetails/?id=2577441180).
 
+Ensure to have camera in the binoculars slot.
+
+Equip the camera with key <kbd>B</kbd>, press mouse right button to switch to camera view, then take photo with mouse left button.
+
+By default, it will also store photos in user profile. You can disable this in cTab addon settings.
 
 # Imagery Intelligence Feed
 
@@ -46,10 +63,3 @@ Aerial photos that are not too distorted, can be displayed on the map. Click on 
 Photos are available in "Imagery Intelligence Feed". On the left bottom corner, click on ![image](https://github.com/user-attachments/assets/a9c035be-3523-4bb3-b776-3f73a9bca00e) feed icon
 
 You can use the "Download all" button to get a zip file with all photos from the feed.
-
-
-
-
-
-
-
