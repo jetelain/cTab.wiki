@@ -19,8 +19,11 @@ If you have a large communauty, you can host up to 500 players, but server must 
 
 # 2.A. Install cTabWebApp : Scripted installation
 
+## Install .NET 8 SDK
 
-# 2.B. Install cTabWebApp : Manual installation
+## Launch install script
+
+# 2.B. Install cTabWebApp : Full manual installation
 
 ## Install .NET 8 runtime
 
