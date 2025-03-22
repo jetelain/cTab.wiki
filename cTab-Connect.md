@@ -1,6 +1,6 @@
 cTab on your mobile device
 
-Previously known as cTab IRL and as SIT 1erGTD (it's still called ctab_irl in the code).
+Previously known as "cTab IRL" and as "SIT 1erGTD" (it's still called ctab_irl in the code).
 
 cTab Connect is a client-only mod. It requires cTab Advanced mod on server and client.
 
