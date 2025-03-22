@@ -1,4 +1,4 @@
-This documentation is about a work in progress feature. It's not yet available.
+This documentation is about a work in progress feature. It's available in [Beta version](https://steamcommunity.com/sharedfiles/filedetails/?id=3438247879)
 
 # Requirements
 
