@@ -14,7 +14,7 @@ Note: The current version is not compatible with Battleye (future version might 
 
 # Maps
 
-cTab connect uses the maps from [PLANOPS Atlas](https://atlas.plan-ops.fr/maps/arma3). If a map is missing (black screen), you can [Ask for a new Arma 3 map](https://github.com/jetelain/GameMapStorage.Arma3/issues/new?assignees=jetelain&labels=new+map&projects=&template=ask-for-a-new-arma-3-map.md&title=Add+new+map+%5Bname+of+the+map%5D) ou contact GrueArbre on [Discord](https://discord.gg/JPQJAbpW57).
+cTab connect uses the maps from [PLANOPS Atlas](https://atlas.plan-ops.fr/maps/arma3). If a map is missing (black screen), you can [Ask for a new map](https://github.com/jetelain/GameMapStorage.Arma3/issues/new?assignees=jetelain&labels=new+map&projects=&template=ask-for-a-new-arma-3-map.md&title=Add+new+map+%5Bname+of+the+map%5D) ou contact GrueArbre on [Discord](https://discord.gg/JPQJAbpW57).
 
 # Self-hosting cTab Web Server
 
