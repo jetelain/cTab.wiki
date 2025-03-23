@@ -1,12 +1,16 @@
-cTab on your mobile device
-
-Previously known as "cTab IRL" and as "SIT 1erGTD" (it's still called ctab_irl in the code).
+cTab on your mobile device. Previously known as "cTab IRL" and as "SIT 1erGTD" (it's still called ctab_irl in the code).
 
 cTab Connect is a client-only mod. It requires cTab Advanced mod on server and client.
 
 # User manual
 
-See https://ctab.plan-ops.fr/ for instructions to connect your mobile device to cTab.
+Mod is available on Steam Workshop:
+- [Stable Version](https://steamcommunity.com/sharedfiles/filedetails/?id=2262009445) 
+- [Beta Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3438247879)
+
+See https://ctab.plan-ops.fr/ for instructions on how to connect your mobile device to cTab.
+
+Note: The current version is not compatible with Battleye (future version might get whitelisted).
 
 # Maps
 
