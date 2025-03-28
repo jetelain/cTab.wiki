@@ -1,8 +1,8 @@
 ## Documentation
 
 For end users
-- [User Documentation](User-Documentation)
-- [cTab Connect](cTab-Connect)
+- [cTab Advanced : User Documentation](User-Documentation)
+- [cTab Connect : Connect you mobile phone or tablet to cTab](cTab-Connect)
 - [Photos Documentation](Photos-Documentation) (Available only in Beta version)
 
 For mission makers and community owners
