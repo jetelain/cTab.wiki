@@ -67,6 +67,6 @@ You can use the "Archive" button to get a zip file with all photos from the feed
 # Limitations
 
 Current limitations on ctab.plan-ops.fr (subject to change in the future):
-- Photos must have a 16:9 aspect ratio and a resolution of up to 1920x1080 (images with higher resolutions will be downscaled).
+- Photos are cropped to a 16:9 aspect ratio and are limited to a resolution of up to 1920x1080 (images with higher resolutions will be downscaled).
 - Photos are retained for 1 day. Please use the "Archive" feature if you need to keep images for a longer period.
 - A session can contain up to 75 photos. When you take the 76th photo, the first one will be removed to maintain the limit.
